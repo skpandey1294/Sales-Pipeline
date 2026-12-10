@@ -1,14 +1,16 @@
 # Sales Pipeline
 
-**Live app:** https://skpandey1294.github.io/Sales-Pipeline-FE/
+- **Live app:** https://skpandey1294.github.io/Sales-Pipeline/
+
+- **Screen recording:** https://drive.google.com/file/d/106qGGaHKBV0CDJZYf9MjiS-nuq-jXuiC/view?usp=sharing
+
+**Write-up:** (what/why, UX decisions, failure handling, what's next): [`docs/WRITEUP.md`](docs/WRITEUP.md)
 
 A work queue for a 20-person sales team and ~50,000 deals. React 19 + TypeScript + Zustand, no real backend: a fake in-browser API supplies the data, delays, failures and teammate activity.
 
 ```bash
 npm install && npm run dev      # then open http://localhost:5173
 ```
-
-Write-up (what/why, UX decisions, failure handling, what's next): [`docs/WRITEUP.md`](docs/WRITEUP.md)
 
 ## What you get
 
