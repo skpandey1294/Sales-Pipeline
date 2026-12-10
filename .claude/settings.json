@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\sumit pandey\\\\Repo\\\\Sales-Pipeline-FE\"; $result = npx tsc -b 2>&1; Write-Host $result; Write-Host \"EXIT: $LASTEXITCODE\")",
+      "PowerShell(cd \"c:\\\\Users\\\\sumit pandey\\\\Repo\\\\Sales-Pipeline-FE\"; $result = npm run lint 2>&1; Write-Host $result; Write-Host \"EXIT: $LASTEXITCODE\")",
+      "PowerShell(cd \"c:\\\\Users\\\\sumit pandey\\\\Repo\\\\Sales-Pipeline-FE\"; $result = npm test 2>&1; Write-Host \\($result | Select-Object -Last 20\\); Write-Host \"EXIT: $LASTEXITCODE\")",
+      "PowerShell(node \"C:\\\\Users\\\\sumit pandey\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\198005580230\\\\scratchpad\\\\inspect-dom.mjs\" 2>&1)",
+      "PowerShell(node \"C:\\\\Users\\\\sumit pandey\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\198005580230\\\\scratchpad\\\\inspect-dom.js\" 2>&1)",
+      "PowerShell(node \"C:\\\\Users\\\\sumit pandey\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\198005580230\\\\scratchpad\\\\screenshot.js\" 2>&1)"
+    ]
+  }
+}

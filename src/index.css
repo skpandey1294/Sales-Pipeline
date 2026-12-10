@@ -1,0 +1,61 @@
+:root {
+  /* Design tokens */
+  --ink: #1B1B1A;
+  --bg-page: #F6F6F4;
+  --surface: #FFFFFF;
+  --border: #E4E4E0;
+  --border-ctrl: #D4D4CF;
+  --text-muted: #5F5F5A;
+  --accent: #2748C7;
+  --accent-tint: #EAEFFD;
+  --accent-dark: #1B3499;
+  --failed-text: #A3200F;
+  --failed-bg: #FDECE9;
+  --failed-border: #F3B8AE;
+  --won: #067647;
+  --won-bg: #DCFAE6;
+  --won-border: #ABEFC6;
+  --lost: #A3200F;
+  --lost-bg: #FDECE9;
+  --lost-border: #F3B8AE;
+  --teammate-text: #0B5F57;
+  --teammate-bg: #E3F3F0;
+  --amber-text: #7A4300;
+  --amber-bg: #FFF1D1;
+  --radius-ctrl: 8px;
+  --radius-card: 10px;
+  --radius-pill: 999px;
+
+  /* Legacy aliases referenced in App.css */
+  --text: var(--text-muted);
+  --text-h: var(--ink);
+  --bg: var(--surface);
+  --code-bg: #F0F0EE;
+  --accent-bg: var(--accent-tint);
+  --accent-border: var(--accent);
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+
+  --select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%235F5F5A' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --heading: 'Inter', system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 400 14px/150% var(--sans);
+  letter-spacing: 0;
+  color: var(--ink);
+  background: var(--bg-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
